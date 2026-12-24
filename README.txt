@@ -60,3 +60,4 @@ DATA LOCATIONS
 --------------
 Settings and chat history:  %USERPROFILE%\.quickchat-desktop
 Received files:             %USERPROFILE%\Downloads\QuickChat
+
